@@ -14,7 +14,8 @@ zerofetch displays useful information about your system, including:
 
 ## Installation
 
-bash
+bash:
+
 git clone https://github.com/<your-username>/zerofetch.git
 cd zerofetch
 
